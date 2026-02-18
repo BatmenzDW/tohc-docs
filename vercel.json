@@ -28,5 +28,6 @@
       "source": "/Troubleshooting",
       "destination": "/troubleshooting"
     }
-  ]
+  ],
+  "outputDirectory": ".vuepress/dist"
 }
